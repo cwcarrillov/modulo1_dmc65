@@ -24,7 +24,7 @@ elif modulo == "Arreglos":
   fin_arreglo = st.number_input("Ingrese el valor final del rango de su arreglo",  min_value = 0 , max_value =1000, value = 10)
   step_arreglo = st.slider("Seleccione el step de su arreglo", min_value = 0 , max_value =10 , value = 1)
   arreglo = np.arange(inicio_arreglo, fin_arreglo, step_arreglo)
-  st.write(lista)
+  st.write(arreglo)
   
 
 elif modulo == "Funciones":
